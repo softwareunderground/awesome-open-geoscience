@@ -87,6 +87,7 @@ Awesome software projects sub-categorized by focus.
 - [Wellpathpy](https://github.com/Zabamund/wellpathpy) – ![Python](media/icon/python.png) – Light package to load well deviations.
 - [Welly](https://github.com/agile-geoscience/welly) – ![Python](media/icon/python.png) Analyzing and processing well log data.
 ### Simulation and Modelling
+- [AquaScope](https://github.com/Rekin226/aquascope) – ![Python](media/icon/python.png) River discharge and water data from 39 data sources in one schema, with flood frequency analysis, 15-day river flow forecasts and exports to HEC-RAS, HEC-HMS, SWMM and MODFLOW 6.
 - ![Awesome](media/icon/awesome.png) [Basic Model Interface (BMI)](https://github.com/csdms/bmi) – ![C](media/icon/c.png) ![C++](media/icon/cplusplus.png) ![Fortran](media/icon/fortran.png) ![Python](media/icon/python.png) A standardized set of functions for model-model and model-data coupling.
 - [bh_tomo](https://github.com/groupeLIAMG/bh_tomo) – ![matlab](media/icon/matlab.png) Borehole radar and seismic tomography package.
 - [BlenderGeoModeller](https://github.com/bsomps/BlenderGeoModeller) – ![Python](media/icon/python.png) A Blender add-on with a collection of tools for 3-D geological modelling.
