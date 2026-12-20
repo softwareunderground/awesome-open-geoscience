@@ -227,6 +227,7 @@ Awesome software projects sub-categorized by focus.
 - [Tethys Research Data Repository](https://www.tethys.at/) – Publisher for geoscientific research data. Has comprehensive data about Austria across multiple geoscience disciplines.
 - [Türkiye Deprem Verisi](https://github.com/Ayberkrk/turkiye-deprem-verisi) – Turkey-specific earthquake catalogue and seismic waveform dataset: 84,100 deduplicated events (USGS+EMSC+ISC, 1990-present) and 5,413 real multi-component strong-motion/broadband waveform records with engineering features (PGA/PGV/Sa/Arias/CAV) and site classification (Vs30/NEHRP, 277 stations). Also on [Hugging Face](https://huggingface.co/datasets/Ayberkkr/turkiye-deprem-verisi), archived with a Zenodo DOI ([10.5281/zenodo.22754705](https://doi.org/10.5281/zenodo.22754705)).  
 - [Texas Oil & Gas Production by County, 1993–2026 (Royalty Clerk)](https://zenodo.org/records/23818209) – Monthly Railroad Commission of Texas oil and gas production for all 254 Texas counties from January 1993 to August 2026, with the top 100 operators. CC BY-NC 4.0.
+- [2027 Total Solar Eclipse Local Circumstances (DE440s)](https://github.com/nderkowski/de440s-eclipse-2027) – CC BY 4.0 dataset of C1–C4 contact times, totality duration, Sun altitude/azimuth, path-edge distance and August cloud cover for 392 towns across 103 countries, computed from NASA JPL DE440s with a Python lookup script (companion regional maps and 23-place kit archived on Zenodo: [10.5281/zenodo.25253288](https://doi.org/10.5281/zenodo.25253288))
 
 
 | ▲ [Top](#awesome-open-geoscience) |
